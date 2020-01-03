@@ -24,3 +24,7 @@ Download the Visual Paradigm project file: [RAGHAM-bank-card-vpp.zip](http://mob
 
 ## More information
 Please contact us via Email or visit our websites for more information. Since the websites are in Farsi, Google Translate service can be helpful for translation.
+* info@kasabeh.org
+* [http://opensource.kasabeh.org](http://opensource.kasabeh.org)
+* [http://mobile.kasabeh.org](http://mobile.kasabeh.org)
+* [https://kasabeh.org](https://kasabeh.org)
