@@ -20,6 +20,7 @@ Download the Visual Paradigm project file: [RAGHAM-bank-card-vpp.zip](http://mob
 ## App Screenshots
 ![Start page of RAGHAM Bank Card](http://opensource.kasabeh.org/images/01-card-bank-start-page.png)
 ![Bank card sharing](http://opensource.kasabeh.org/images/03-share-card-bank.png)
+![List of banks](http://opensource.kasabeh.org/images/05-banks-list.png)
 ![Bank card action button](http://opensource.kasabeh.org/images/04-share-via-whatsApp.png)
 
 ## More information
