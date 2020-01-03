@@ -1,1 +1,0 @@
-![KASABEH accounting logo and logo type](http://kasabeh.org/images/accounting-logo-logotype.png)
