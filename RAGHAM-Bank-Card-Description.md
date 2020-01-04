@@ -15,7 +15,7 @@ The RAGHAM Bank Card app is published under GNU General Public license (In Farsi
 ![Bank card ERD](http://opensource.kasabeh.org/images/card-bank-ERD.jpg)
 
 ## Visual Paradigm Project
-Download the Visual Paradigm project file: [RAGHAM-Bank-Card-vpp.zip](http://kasabeh.org/app-sources/RAGHAM-bank-card-vpp.zip)
+Download the Visual Paradigm project file: [RAGHAM-Bank-Card-vpp.zip](http://opensource.kasabeh.org/app-sources/RAGHAM-bank-card-vpp.zip)
 
 ## App Screenshots
 ![Start page of RAGHAM Bank Card](http://opensource.kasabeh.org/images/01-card-bank-start-page.png)
